@@ -7,5 +7,6 @@ export default defineConfig({
   fixedExtension: false,
   nodeProtocol: true,
   platform: 'node',
-  unbundle: true
+  unbundle: true,
+  sourcemap: true
 });
